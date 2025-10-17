@@ -1,0 +1,167 @@
+/* Basic Reset and Variables */
+:root {
+    /* Changed from red to a deep blue/teal for a professional tech feel */
+    --primary-blue: #2A6878; 
+    --light-pink-bg: #F4F8F8; /* Light gray-blue background */
+    --dark-text: #212121;
+    --light-text: #555;
+    --social-color: #777;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--light-pink-bg);
+}
+
+/* ================================
+  Header / Navbar Styling 
+================================
+*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #fff;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.blue-circle { /* Changed class name and color */
+    width: 30px;
+    height: 30px;
+    background-color: var(--primary-blue);
+    border-radius: 50%;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark-text);
+    margin-left: 30px;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-blue);
+}
+
+.hire-me-btn {
+    /* Updated background color */
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.hire-me-btn:hover {
+    background-color: #1a5666; /* Darker shade on hover */
+}
+
+/* ================================
+  Hero Section Styling 
+================================
+*/
+.hero-section {
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    min-height: 80vh;
+    align-items: center;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    padding-left: 8%;
+    padding-top: 50px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 40px;
+}
+
+.social-icon {
+    text-decoration: none;
+    color: var(--social-color);
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.text-content {
+    max-width: 500px;
+}
+
+.intro-text {
+    font-size: 24px;
+    color: var(--dark-text);
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.name-heading {
+    font-size: 60px;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.description-text {
+    font-size: 16px;
+    color: var(--light-text);
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.learn-more-btn {
+    /* Updated background color and text */
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.learn-more-btn:hover {
+    background-color: #1a5666; /* Darker shade on hover */
+}
+
+.hero-image-container {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+    padding-right: 0;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin-top: -50px;
+    object-fit: contain;
+}
